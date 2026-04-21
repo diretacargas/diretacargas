@@ -1,0 +1,168 @@
+{
+  "version": "0.4",
+  "title": "Direta Cargas Premium",
+  "type": "page",
+  "content": [
+    {
+      "id": "4944567b",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width"
+      },
+      "elements": [
+        {
+          "id": "29ae0944",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "7272a22e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Transporte de cargas com agilidade, seguran\u00e7a e alta performance",
+                "size": "xl"
+              }
+            },
+            {
+              "id": "62805cb0",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "A Direta Cargas Transportes oferece solu\u00e7\u00f5es log\u00edsticas estrat\u00e9gicas para empresas que exigem efici\u00eancia e confiabilidade."
+              }
+            },
+            {
+              "id": "a8adf620",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Falar no WhatsApp",
+                "link": {
+                  "url": "https://wa.me/5511954904631"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed7e4240",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "d6b1af61",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "5012ade5",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Transporte Fracionado",
+                "description_text": "Agilidade e economia."
+              }
+            }
+          ]
+        },
+        {
+          "id": "4f5cf06e",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "a285d400",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Carga Lota\u00e7\u00e3o",
+                "description_text": "Rapidez e exclusividade."
+              }
+            }
+          ]
+        },
+        {
+          "id": "31a7e3c3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "a7371bcf",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Distribui\u00e7\u00e3o",
+                "description_text": "Alta capilaridade."
+              }
+            }
+          ]
+        },
+        {
+          "id": "34507980",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "0b4b25f0",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title_text": "Log\u00edstica Personalizada",
+                "description_text": "Sob medida para sua empresa."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5d8350c",
+      "elType": "section",
+      "settings": {},
+      "elements": [
+        {
+          "id": "44d84d1c",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "2c549ac1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Precisa de um parceiro log\u00edstico confi\u00e1vel?",
+                "size": "xl"
+              }
+            },
+            {
+              "id": "9da7668c",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Solicitar Cota\u00e7\u00e3o",
+                "link": {
+                  "url": "https://wa.me/5511954904631"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
